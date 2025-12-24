@@ -1,0 +1,53 @@
+TOPIC 1 (Type Annotation)
+
+be familar with various typed hint like
+typedDict, optional, Any, Annotated etc
+---------------------------------------------------------
+
+TOPIC 2  (LANGGRAPH ELEMENTS) 
+
+1. State -> The state is shared data structure that holds th ecurrent informatio or context of the entire application.
+            In simple terms it is application's memory, keepingh track of variables and data that nodes can access
+            and modify as they execute.
+
+2. Node -> Nodes are individual fucntions or operations that perform specific tasks within the graph.
+            Each node receives input (often the current state), processes it, and produces and output or an
+            updated state.
+
+3. Graph -> A Graph in LANGGRAPH is the overreaching structure that maps our how differernt task (nodes) are connected
+            and executed. It visually represents the workflow, showing the sequence and conditional paths between various
+            operations. 
+
+4. Edges -> Edges are the connections between the nodes that determine the flow of execution.
+            They tell us which node should be executed next after the current one completes its task.
+
+5. Conditional Edges -> They are special connections that decied the next node to execute based on specific condition
+                        or logic applied to the current state.
+
+
+6. START -> The start node is a virtual entry point in LANGGRAPH, marking where the workflow begins.
+
+7. END -> The end node is a virtual exit point in LANGGRAPH, marking where the workflow ends.
+
+8. Tools -> Tool sare special fucntions that node can utlize to perform specific tasks such as fetching data from api .
+
+9. ToolNode -> A ToolNode is just a special kind of node whose main job is to run a tool. It connects the tool's output back into state.
+                so other nodes can use that info.
+
+10. StateGraph -> A StateGraph is a class in LANGGRAPH used to build and compile the graoph structure. It manages th enodes, edges, and the overall
+                    state, ensuring that the workflow operates in a unified way an dthat data flows correctly between components.
+
+11. Runnable -> A runnable in LANGGRAPH is standarized, executable component that performs a specific task within an AI workflow.
+                It serves as a fundamental building block, allowing for us to create modular systems.
+
+
+
+
+TOPIC 3  (MESSAGES) 
+
+1. HumanMessage
+2. AIMessage
+3. SystemMessage
+4. FunctionMessage
+5. ToolMessage
+6. BaseMessage -> all in one, parent class for all these MESSAGES

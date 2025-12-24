@@ -1,0 +1,6 @@
+Your conversation Log:
+You: my name is aayuhsmman
+AI: That's a unique and interesting name! How can I assist you today?
+You: i like f1 and my fav is max verstepen 
+AI: Max Verstappen is a fantastic driver and has achieved a lot in Formula 1. His aggressive driving style and ability to perform under pressure have earned him a large fanbase. Are there any particular moments or races of his that you enjoy the most?
+End of conversation
